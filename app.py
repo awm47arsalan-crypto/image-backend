@@ -25,4 +25,7 @@ def enhance():
 
     return send_file("output.jpg", mimetype='image/jpeg')
 
-app.run()
+import os
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=int(os.environ.get("PORT", 5000)))
